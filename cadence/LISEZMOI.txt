@@ -1,0 +1,51 @@
+CADENCE, VERSION INSTALLABLE
+============================
+
+Ce dossier contient l'application complète. Il suffit de la mettre en ligne
+une fois (gratuit), puis de l'ajouter à l'écran d'accueil de ton téléphone.
+
+1. METTRE L'APPLICATION EN LIGNE (HTTPS obligatoire)
+
+   Option simple : Netlify Drop
+   - Ouvre app.netlify.com/drop sur un ordinateur.
+   - Glisse tout le dossier "cadence" dans la page.
+   - Crée un compte gratuit pour garder le site en ligne.
+   - Tu obtiens une adresse du type https://nom-du-site.netlify.app
+
+   Option alternative : GitHub Pages
+   - Crée un dépôt, envoie-y tous les fichiers du dossier.
+   - Réglages du dépôt, rubrique Pages, choisis la branche principale.
+   - L'adresse est https://ton-compte.github.io/nom-du-depot/
+
+2. L'INSTALLER SUR TON TÉLÉPHONE
+
+   iPhone : ouvre l'adresse dans Safari, touche Partager, puis
+            "Sur l'écran d'accueil".
+   Android : ouvre l'adresse dans Chrome, menu (trois points), puis
+            "Installer l'application" ou "Ajouter à l'écran d'accueil".
+
+   L'icône Cadence apparaît, l'app s'ouvre en plein écran et fonctionne
+   sans connexion.
+
+3. RÉCUPÉRER TES SÉANCES DE LA VERSION CLAUDE
+
+   Dans la version Claude : Réglages, Exporter (.json).
+   Dans la version installée : Réglages, Importer, puis choisis le fichier.
+   Tes séances, objectifs et ta semaine type sont repris.
+
+4. SAUVEGARDE
+
+   Dans cette version, tes données restent sur le téléphone (pas de compte).
+   Pense à faire un export (Réglages, Exporter) de temps en temps, par
+   exemple chaque mois, et garde le fichier dans tes fichiers ou ton cloud.
+
+5. RAPPELS
+
+   Un site ne peut pas te prévenir quand il est fermé. Pour recevoir une
+   vraie alarme, utilise Réglages, "Exporter vers mon calendrier" : chaque
+   séance planifiée arrive dans ton calendrier avec son alarme.
+
+6. METTRE À JOUR PLUS TARD
+
+   Remplace les fichiers en ligne par les nouveaux. Dans sw.js, change
+   "cadence-v1" en "cadence-v2" pour forcer la mise à jour sur les téléphones.
